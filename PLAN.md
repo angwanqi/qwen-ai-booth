@@ -28,8 +28,9 @@ Based on your sketch:
 
 **1. Image Generation Pipeline**
 - Capture user photo (webcam or upload)
-- Composite person + mascot using Pillow
-- Generate polaroid frame with logos
+- Send user photo + mascot reference to Qwen image generation API
+- AI generates new image with person + mascot together (clean background)
+- Add polaroid frame with Alibaba Cloud & Qwen logos
 - Save to `./assets/photos/`
 
 **2. Video Generation Pipeline**
@@ -57,10 +58,11 @@ Based on your sketch:
 - [ ] Asset storage folder
 
 ### Phase 2: Image Generation (Day 2-3)
-- [ ] Integrate Qwen APIs
-- [ ] Build polaroid compositing
-- [ ] Logo placement
-- [ ] Test output quality
+- [x] Integrate Qwen-VL for image understanding
+- [x] Integrate Wanx for image generation  
+- [x] Build polaroid compositing
+- [x] Logo placement
+- [ ] Test output quality with real API key
 
 ### Phase 3: Video + QR Code (Day 4-5)
 - [ ] Simple video generation
